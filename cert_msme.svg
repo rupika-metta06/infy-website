@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180" width="200" height="150">
+  <g transform="translate(10, 5)">
+    <!-- Golden Ashoka Lion -->
+    <g transform="translate(110, 8) scale(0.55)">
+      <path d="M 12 10 Q 18 2 24 10 Q 30 2 36 10 L 36 28 Q 42 34 40 44 L 38 55 Q 36 60 24 60 Q 12 60 10 55 L 8 44 Q 6 34 12 28 Z" fill="#D97706"/>
+      <circle cx="24" cy="67" r="6" fill="none" stroke="#D97706" stroke-width="2"/>
+      <rect x="6" y="74" width="36" height="5" fill="#D97706" rx="1"/>
+      <text x="24" y="90" font-family="'Poppins', sans-serif" font-size="7" font-weight="700" fill="#D97706" text-anchor="middle">सत्यमेव जयते</text>
+    </g>
+
+    <!-- Striped MSME Block Wordmark -->
+    <text x="110" y="112" font-family="'Impact', 'Arial Black', sans-serif" font-weight="900" font-size="34" fill="#18181B" text-anchor="middle" letter-spacing="4">MSME</text>
+    
+    <!-- Subtitle lines -->
+    <text x="110" y="132" font-family="'Poppins', sans-serif" font-weight="800" font-size="8.5" fill="#18181B" text-anchor="middle" letter-spacing="0.5">MICRO, SMALL &amp; MEDIUM ENTERPRISES</text>
+    <text x="110" y="146" font-family="'Poppins', sans-serif" font-weight="700" font-size="8.5" fill="#3F3F46" text-anchor="middle">सूक्ष्म, लघु एवं मध्यम उद्यम</text>
+  </g>
+</svg>

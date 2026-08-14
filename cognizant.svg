@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 50" width="140" height="50">
+  <g transform="translate(10, 5)">
+    <!-- Hexagonal 3D Ribbon C -->
+    <path d="M 18 5 L 30 12 L 30 26 L 18 33 L 6 26 L 6 12 Z" fill="none" stroke="#0033A0" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M 30 12 L 18 19 L 18 33" fill="none" stroke="#00A4EF" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M 6 12 L 18 19 L 30 12" fill="none" stroke="#00529C" stroke-width="4" stroke-linejoin="round"/>
+  </g>
+  <text x="88" y="32" font-family="'Poppins', sans-serif" font-weight="700" font-size="16" fill="#0033A0" text-anchor="middle">Cognizant</text>
+</svg>

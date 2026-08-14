@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 50" width="120" height="50">
+  <g transform="translate(60, 15)" text-anchor="middle">
+    <path d="M-6 -6 Q-2 -12 0 -6 Q2 0 -6 -6" fill="#C62828"/>
+    <ellipse cx="0" cy="2" rx="10" ry="3" fill="none" stroke="#C62828" stroke-width="1.5"/>
+    <ellipse cx="0" cy="5" rx="14" ry="4" fill="none" stroke="#C62828" stroke-width="1"/>
+  </g>
+  <text x="60" y="38" font-family="'Poppins', sans-serif" font-weight="700" font-size="16" fill="#263238" text-anchor="middle">Kaar</text>
+</svg>

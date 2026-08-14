@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 50" width="140" height="50">
+  <g transform="translate(10, 8)">
+    <path d="M 6 8 L 22 17 L 6 26" fill="none" stroke="#A60067" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="86" y="32" font-family="'Poppins', sans-serif" font-weight="700" font-size="16" fill="#000000" text-anchor="middle">Accenture</text>
+</svg>

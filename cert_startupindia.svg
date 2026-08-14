@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 120" width="200" height="100">
+  <!-- #startupindia Text -->
+  <text x="120" y="60" font-family="'Poppins', sans-serif" font-weight="800" font-size="25" fill="#EA580C" text-anchor="middle">
+    #startupind<tspan fill="#1D4ED8">i</tspan>a
+  </text>
+  <!-- Green Staircase Line -->
+  <path d="M 175 68 L 195 68 L 195 86 L 210 86" fill="none" stroke="#16A34A" stroke-width="4.5" stroke-linecap="square"/>
+</svg>

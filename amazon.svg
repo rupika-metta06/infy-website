@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 40" width="120" height="40">
+  <!-- Amazon Wordmark -->
+  <text x="60" y="24" font-family="'Poppins', 'Arial', sans-serif" font-weight="800" font-size="22" fill="#FF9900" text-anchor="middle" letter-spacing="-0.5">amazon</text>
+  <!-- Signature Orange Smile Arrow -->
+  <path d="M 28 27 C 48 37 72 37 92 27" fill="none" stroke="#FF9900" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M 88 24 L 94 28 L 88 32 Z" fill="#FF9900"/>
+</svg>

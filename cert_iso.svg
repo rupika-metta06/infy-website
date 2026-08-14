@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="160" height="160">
+  <defs>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="30%" stop-color="#FDE68A"/>
+      <stop offset="70%" stop-color="#D97706"/>
+      <stop offset="100%" stop-color="#92400E"/>
+    </linearGradient>
+  </defs>
+  <!-- Scalloped Starburst Gold Badge -->
+  <circle cx="100" cy="100" r="85" fill="url(#goldGrad)" stroke="#B45309" stroke-width="3"/>
+  <circle cx="100" cy="100" r="76" fill="none" stroke="#78350F" stroke-dasharray="3 3" stroke-width="1.5"/>
+  <circle cx="100" cy="100" r="70" fill="#FFFFFF" opacity="0.15"/>
+  
+  <!-- Ribbon Banner -->
+  <rect x="15" y="82" width="170" height="36" rx="4" fill="#18181B" stroke="#F59E0B" stroke-width="1.5"/>
+  
+  <!-- Text Elements -->
+  <text x="100" y="62" font-family="'Poppins', sans-serif" font-weight="900" font-size="12" fill="#000000" text-anchor="middle" letter-spacing="2">★ CERTIFIED ★</text>
+  <text x="100" y="106" font-family="'Poppins', 'Arial Black', sans-serif" font-weight="900" font-size="20" fill="#FFFFFF" text-anchor="middle" letter-spacing="1">ISO 9001</text>
+  <text x="100" y="145" font-family="'Poppins', sans-serif" font-weight="900" font-size="12" fill="#000000" text-anchor="middle" letter-spacing="2">★ CERTIFIED ★</text>
+</svg>
